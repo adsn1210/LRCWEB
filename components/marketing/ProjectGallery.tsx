@@ -70,7 +70,7 @@ function FilterGroup<T extends string>({
               aria-pressed={active}
               className={`flex h-10 items-center border px-4 text-sm font-medium transition ${
                 active
-                  ? "border-accent-500 bg-accent-500 text-base-50"
+                  ? "border-accent-700 bg-accent-700 text-base-50"
                   : "border-base-200 text-ink-700 hover:border-accent-500 hover:text-accent-600"
               }`}
             >

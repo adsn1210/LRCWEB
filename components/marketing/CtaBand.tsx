@@ -35,7 +35,7 @@ export function CtaBand({
         </div>
         <Link
           href="/contacto"
-          className="flex h-12 shrink-0 items-center justify-center bg-accent-500 px-7 text-[15px] font-semibold text-base-50 transition hover:bg-accent-600"
+          className="flex h-12 shrink-0 items-center justify-center bg-accent-700 px-7 text-[15px] font-semibold text-base-50 transition hover:bg-accent-600"
         >
           {ctaLabel}
         </Link>

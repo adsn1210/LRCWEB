@@ -236,7 +236,7 @@ export function ProjectWizard({ sourcePage }: ProjectWizardProps) {
         <button
           type="submit"
           disabled={pending}
-          className="flex h-12 items-center justify-center bg-accent-500 px-7 text-[15px] font-semibold text-base-50 transition hover:bg-accent-600 disabled:cursor-not-allowed disabled:opacity-60"
+          className="flex h-12 items-center justify-center bg-accent-700 px-7 text-[15px] font-semibold text-base-50 transition hover:bg-accent-600 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {pending ? "Enviando…" : "Enviar solicitud"}
         </button>

@@ -21,6 +21,7 @@ Base neutra y luminosa con acento **taupe**, extraído directamente del logotipo
 
   --color-accent-500: #AD8E7F; /* Taupe del logo — CTAs, detalles, iconos activos */
   --color-accent-600: #876739; /* hover del acento y texto de acento; oscurecido desde #96733F el 2026-11-27 para cumplir AA */
+  --color-accent-700: #836C61; /* fondo de botones principales (texto base-50, 4,66:1); el taupe del logo daba 3,0:1 */
 
   --color-brand-taupe: #AD8E7F;      /* bloque logo + texto principal */
   --color-brand-beige: #D6A99A;      /* bloque izquierdo del logo */
@@ -32,7 +33,7 @@ Base neutra y luminosa con acento **taupe**, extraído directamente del logotipo
 }
 ```
 
-Regla de uso: fondo `bg-base-50`/`bg-base-100` alternando por sección, texto en `text-ink-900` (títulos) e `text-ink-700` (párrafos), `accent-500` reservado para CTAs y elementos interactivos clave — no usarlo como color de fondo grande, sirve para destacar, no para empapelar. Los tonos `brand-*` quedan disponibles para detalles que quieran remitir directamente a los bloques del logo (separadores, iconos, tags de categoría).
+Regla de uso: fondo `bg-base-50`/`bg-base-100` alternando por sección, texto en `text-ink-900` (títulos) e `text-ink-700` (párrafos), `accent-500` reservado para detalles y elementos interactivos clave, y `accent-700` como fondo de los botones principales (CTAs) para cumplir el contraste AA con texto claro — no usarlo como color de fondo grande, sirve para destacar, no para empapelar. Los tonos `brand-*` quedan disponibles para detalles que quieran remitir directamente a los bloques del logo (separadores, iconos, tags de categoría).
 
 ## 3. Tipografía
 

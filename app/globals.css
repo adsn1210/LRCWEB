@@ -17,6 +17,9 @@
      3,9–4,1:1 y no llegaba al AA de 4,5:1 que exige FRONTEND.md (fallo de contraste en PageSpeed).
      Ahora 4,6–5,0:1, y el texto blanco sobre él (hover de los CTA) también mejora. */
   --color-accent-600: #876739;
+  /* Fondo de los botones principales (2026-11-27): el taupe del logo (accent-500) con texto
+     base-50 daba 3,0:1. Mismo tono oscurecido hasta 4,66:1 (AA). accent-500 sigue para detalles. */
+  --color-accent-700: #836c61;
 
   --color-brand-taupe: #ad8e7f;
   --color-brand-beige: #d6a99a;

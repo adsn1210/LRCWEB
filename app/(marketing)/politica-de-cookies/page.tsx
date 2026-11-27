@@ -85,7 +85,7 @@ export default function PoliticaDeCookiesPage() {
             Puedes cambiar tu decisión sobre cookies en cualquier momento, incluso después de haberla tomado la
             primera vez:
           </p>
-          <ManageCookiesButton className="mt-5 flex h-12 items-center justify-center bg-accent-500 px-7 text-[15px] font-semibold text-base-50 transition hover:bg-accent-600">
+          <ManageCookiesButton className="mt-5 flex h-12 items-center justify-center bg-accent-700 px-7 text-[15px] font-semibold text-base-50 transition hover:bg-accent-600">
             Volver a configurar mis cookies
           </ManageCookiesButton>
           <p className={p}>
