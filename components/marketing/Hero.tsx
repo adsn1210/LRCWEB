@@ -17,7 +17,8 @@ type HeroProps = {
 export function Hero({ eyebrow, title, description, primaryCta, secondaryCta, note, imageUrl }: HeroProps) {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#2b2621] via-[#423a32] to-[#59493c] py-20 md:py-32">
-      {imageUrl && <Image src={imageUrl} alt="" fill priority sizes="100vw" className="object-cover" />}
+      {/* preload (sustituye a `priority`, obsoleto en Next 16): es el elemento LCP de la página. */}
+      {imageUrl && <Image src={imageUrl} alt="" fill preload quality={60} sizes="100vw" className="object-cover" />}
       {/* Sin imagen (aún no subida en Sanity → "Ajustes del sitio"): degradado decorativo. Con
           imagen: capa oscura encima para que el texto blanco se siga leyendo bien. */}
       <div

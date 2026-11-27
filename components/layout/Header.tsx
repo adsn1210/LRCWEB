@@ -23,7 +23,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-base-200 bg-base-50/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:h-20 md:px-8">
         <Link href="/" aria-label="La Reina de la Casa — Inicio">
-          <Image src="/logo.webp" alt="La Reina de la Casa" width={160} height={34} priority className="h-8 w-auto md:h-9" />
+          <Image src="/logo.webp" alt="La Reina de la Casa" width={160} height={34} loading="eager" className="h-8 w-auto md:h-9" />
         </Link>
 
         <nav aria-label="Principal" className="hidden items-center md:flex">
