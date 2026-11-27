@@ -13,7 +13,10 @@
   --color-ink-900: #221f1b;
 
   --color-accent-500: #ad8e7f; /* Taupe — logo actual */
-  --color-accent-600: #96733f;
+  /* Oscurecido de #96733f a #876739 (2026-11-27, mismo tono): como texto sobre base-50/100 daba
+     3,9–4,1:1 y no llegaba al AA de 4,5:1 que exige FRONTEND.md (fallo de contraste en PageSpeed).
+     Ahora 4,6–5,0:1, y el texto blanco sobre él (hover de los CTA) también mejora. */
+  --color-accent-600: #876739;
 
   --color-brand-taupe: #ad8e7f;
   --color-brand-beige: #d6a99a;

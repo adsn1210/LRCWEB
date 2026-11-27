@@ -20,7 +20,7 @@ Base neutra y luminosa con acento **taupe**, extraído directamente del logotipo
   --color-ink-900: #221F1B;   /* texto principal, headings */
 
   --color-accent-500: #AD8E7F; /* Taupe del logo — CTAs, detalles, iconos activos */
-  --color-accent-600: #96733F; /* hover del acento */
+  --color-accent-600: #876739; /* hover del acento y texto de acento; oscurecido desde #96733F el 2026-11-27 para cumplir AA */
 
   --color-brand-taupe: #AD8E7F;      /* bloque logo + texto principal */
   --color-brand-beige: #D6A99A;      /* bloque izquierdo del logo */
