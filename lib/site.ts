@@ -20,3 +20,25 @@ export const CONTACT_EMAIL = "info@lareinadelacasa.com";
 // en Google Maps como "La Reina de la Casa (usera)"). Al rellenarla, añadir también address/geo
 // al JSON-LD de app/(marketing)/layout.tsx — ya añadido en la misma fecha.
 export const SHOWROOM_ADDRESS = "C. de la Vía, 30, Carabanchel, 28019 Madrid";
+
+// Zonas de trabajo: las mismas que la ficha de Google Business Profile (actualizada 2026-11-27).
+// Fuente única para el texto de las páginas de servicio y el areaServed del JSON-LD, para que web
+// y ficha de Google digan lo mismo (coherencia que Google tiene en cuenta en el SEO local).
+export const SERVICE_AREAS = [
+  "Madrid capital",
+  "Carabanchel",
+  "Usera",
+  "Arganzuela",
+  "Centro",
+  "Retiro",
+  "Moncloa-Aravaca",
+  "Getafe",
+  "Leganés",
+  "Alcorcón",
+  "Móstoles",
+  "Fuenlabrada",
+  "Parla",
+  "Alcalá de Henares",
+  "Torrejón de Ardoz",
+  "Alcobendas",
+] as const;

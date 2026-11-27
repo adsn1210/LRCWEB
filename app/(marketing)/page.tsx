@@ -107,8 +107,8 @@ export default async function Home() {
   return (
     <main className="flex-1">
       <Hero
-        eyebrow="Encimeras y reformas en Madrid"
-        title="Cocinas y reformas que se notan en los detalles"
+        eyebrow="Cocinas y reformas que se notan en los detalles"
+        title="Encimeras de cocina y reformas en Madrid"
         description="Fabricamos e instalamos encimeras de porcelánico, cuarzo compacto y granito, y llevamos tu reforma de cocina, baño o vivienda de principio a fin — desde el primer boceto hasta la última pieza."
         primaryCta={{ label: "Pide presupuesto gratis", href: "/contacto" }}
         secondaryCta={{ label: "Ver proyectos", href: "/proyectos" }}

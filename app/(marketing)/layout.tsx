@@ -31,6 +31,13 @@ const localBusinessJsonLd = {
     longitude: -3.7200336,
   },
   areaServed: "Comunidad de Madrid",
+  // Perfiles oficiales: la ficha de Google Business Profile (showroom de C. de la Vía 30) y las
+  // redes. Ayuda a Google a asociar la web con su ficha de Maps (2026-11-27).
+  sameAs: [
+    "https://maps.google.com/?cid=14033418061005246333",
+    "https://www.facebook.com/lrcencimeras",
+    "https://www.instagram.com/encimeras_lrc",
+  ],
   priceRange: "$$",
   openingHoursSpecification: [
     {
