@@ -21,6 +21,10 @@ export const CONTACT_EMAIL = "info@lareinadelacasa.com";
 // al JSON-LD de app/(marketing)/layout.tsx — ya añadido en la misma fecha.
 export const SHOWROOM_ADDRESS = "C. de la Vía, 30, Carabanchel, 28019 Madrid";
 
+// Ficha de Google Maps del showroom (cid de la ficha de Google Business Profile de C. de la Vía 30).
+// La usan el botón "Cómo llegar" de /contacto y el sameAs del JSON-LD.
+export const GOOGLE_MAPS_URL = "https://maps.google.com/?cid=14033418061005246333";
+
 // Zonas de trabajo: las mismas que la ficha de Google Business Profile (actualizada 2026-11-27).
 // Fuente única para el texto de las páginas de servicio y el areaServed del JSON-LD, para que web
 // y ficha de Google digan lo mismo (coherencia que Google tiene en cuenta en el SEO local).

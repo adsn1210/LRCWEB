@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 import { SHOWROOM_ADDRESS } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Sobre nosotros | La Reina de la Casa",
+  title: "Quiénes somos: taller propio en Madrid | La Reina de la Casa",
   description:
     "Fabricamos e instalamos encimeras y reformas en Madrid con taller propio y un único equipo, de la primera visita a la última pieza.",
   path: "/sobre-nosotros",

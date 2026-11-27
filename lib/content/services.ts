@@ -3,6 +3,9 @@ import type { ServiceSlug } from "@/lib/slugs";
 export type ServiceContent = {
   slug: ServiceSlug;
   title: string;
+  // <title> de la página: palabra clave + "en Madrid" primero y marca al final, ≤ 60 caracteres
+  // para que Google no lo corte (auditoría SEO 2026-11-27).
+  seoTitle: string;
   metaDescription: string;
   eyebrow: string;
   heroTitle: string;
@@ -20,6 +23,7 @@ export const services: ServiceContent[] = [
   {
     slug: "encimeras-de-cocina",
     title: "Encimeras de cocina",
+    seoTitle: "Encimeras de cocina a medida en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/encimeras-de-cocina.jpg",
     metaDescription:
       "Encimeras de cocina a medida en porcelánico, cuarzo compacto y granito: plantillado, fabricación en taller propio e instalación en Madrid.",
@@ -61,6 +65,7 @@ export const services: ServiceContent[] = [
   {
     slug: "reformas-de-cocina",
     title: "Reforma de cocina",
+    seoTitle: "Reformas de cocina en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/reformas-de-cocina.jpg",
     metaDescription:
       "Reforma integral de cocina en Madrid: diseño, mobiliario a medida, encimera y electrodomésticos con un único equipo de principio a fin.",
@@ -90,6 +95,7 @@ export const services: ServiceContent[] = [
   {
     slug: "reformas-de-bano",
     title: "Reforma de baño",
+    seoTitle: "Reformas de baño en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/reformas-de-bano.jpg",
     metaDescription:
       "Reforma de baño en Madrid: demolición, instalaciones, alicatado, sanitarios, mampara y encimera con un único equipo.",
@@ -119,6 +125,7 @@ export const services: ServiceContent[] = [
   {
     slug: "reformas-integrales",
     title: "Reforma integral",
+    seoTitle: "Reformas integrales en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/reformas-integrales.jpg",
     metaDescription:
       "Reforma integral de vivienda o local comercial en Madrid, llave en mano: albañilería, instalaciones y acabados con un único interlocutor.",

@@ -76,7 +76,7 @@ conviene que la revise un gestor o abogado.
 
 - Migrar a Sanity el contenido de servicios y materiales (`lib/content/services.ts`,
   `lib/content/materials.ts`), hoy en código.
-- Mapa de Google Maps en `/contacto` con evento `map_click`, cuando haya dirección.
+- ~~Mapa de Google Maps en `/contacto` con evento `map_click`~~ Hecho 2026-11-27 como enlace "Cómo llegar" (no iframe, por las cookies de terceros antes del consentimiento). Falta la etiqueta de GTM que reenvíe `map_click` a GA4 y marcarlo como evento clave.
 - Rate-limit con Upstash si aparece spam real (el actual es en memoria, "best effort").
 - Registrar la página de entrada de los visitantes que aceptan cookies (ver 2.4).
 
@@ -107,7 +107,7 @@ conviene que la revise un gestor o abogado.
 | `lead_widget_open` / `lead_widget_step` | Apertura y pasos del asistente |
 | `phone_click`, `whatsapp_click` | `PhoneMenu.tsx`, `TrackedWhatsAppLink.tsx` (parámetro `source`) |
 | `email_click` | `TrackedEmailLink.tsx` (contacto, footer, CtaBand) |
-| `map_click` | Pendiente, cuando exista el mapa |
+| `map_click` | Botón "Cómo llegar en Google Maps" de `/contacto` (`TrackedMapLink.tsx`, desde 2026-11-27) |
 
 Las etiquetas de GTM que reenvían estos eventos a GA4 se configuran en la interfaz de GTM.
 

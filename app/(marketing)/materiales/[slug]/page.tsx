@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Hero } from "@/components/marketing/Hero";
 import { ProjectCard } from "@/components/marketing/ProjectCard";
+import Link from "next/link";
 import { CtaBand } from "@/components/marketing/CtaBand";
+import { FaqSection } from "@/components/marketing/FaqSection";
+import { materialFaqs } from "@/lib/content/material-faqs";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { getMaterialBySlug, materials } from "@/lib/content/materials";
 import { getProjects, toProjectCardData } from "@/lib/sanity-projects";
@@ -19,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const material = getMaterialBySlug(slug);
   if (!material) return {};
   return pageMetadata({
-    title: `${material.title} | La Reina de la Casa`,
+    title: material.seoTitle,
     description: material.metaDescription,
     path: `/materiales/${material.slug}`,
   });
@@ -102,6 +105,43 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 {item}
               </li>
             ))}
+          </ul>
+        </div>
+      </section>
+
+      <FaqSection
+        className="bg-base-100"
+        title={`Dudas sobre encimeras de ${material.title.toLowerCase()}`}
+        faqs={materialFaqs[material.slug]}
+      />
+
+      <section className="py-14 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 md:px-8">
+          <p className="text-sm font-semibold uppercase tracking-wide text-accent-600">Compara</p>
+          <h2 className="mt-2.5 font-serif text-3xl font-semibold text-ink-900 md:text-4xl">Otros materiales</h2>
+          <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+            {materials
+              .filter((m) => m.slug !== material.slug)
+              .map((m) => (
+                <li key={m.slug}>
+                  <Link
+                    href={`/materiales/${m.slug}`}
+                    className="block border border-base-200 bg-base-50 p-6 transition-colors hover:border-accent-500 focus-visible:ring-2 focus-visible:ring-accent-500"
+                  >
+                    <span className="font-sans text-lg font-semibold text-ink-900">Encimeras de {m.title.toLowerCase()}</span>
+                    <span className="mt-2 block text-sm text-accent-600">Ver características →</span>
+                  </Link>
+                </li>
+              ))}
+            <li>
+              <Link
+                href="/servicios/encimeras-de-cocina"
+                className="block border border-base-200 bg-base-50 p-6 transition-colors hover:border-accent-500 focus-visible:ring-2 focus-visible:ring-accent-500"
+              >
+                <span className="font-sans text-lg font-semibold text-ink-900">Encimeras de cocina a medida</span>
+                <span className="mt-2 block text-sm text-accent-600">Cómo trabajamos →</span>
+              </Link>
+            </li>
           </ul>
         </div>
       </section>

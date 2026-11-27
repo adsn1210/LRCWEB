@@ -3,6 +3,8 @@ import type { MaterialSlug } from "@/lib/slugs";
 export type MaterialContent = {
   slug: MaterialSlug;
   title: string;
+  // <title> de la página, ≤ 60 caracteres con palabra clave + "en Madrid" (auditoría 2026-11-27).
+  seoTitle: string;
   metaDescription: string;
   eyebrow: string;
   heroTitle: string;
@@ -23,6 +25,7 @@ export const materials: MaterialContent[] = [
   {
     slug: "porcelanico",
     title: "Porcelánico",
+    seoTitle: "Encimeras de porcelánico en Madrid | La Reina de la Casa",
     heroImage: "/images/materiales/porcelanico-encimera.jpg",
     metaDescription:
       "Encimeras de porcelánico técnico en Madrid: resistencia a rayaduras y calor, grandes formatos y mínimas juntas. Fabricación e instalación propia.",
@@ -57,15 +60,18 @@ export const materials: MaterialContent[] = [
   {
     slug: "cuarzo-compacto",
     title: "Cuarzo compacto",
+    seoTitle: "Encimeras de cuarzo compacto en Madrid | La Reina de la Casa",
     heroImage: "/images/materiales/cuarzo-compacto.jpg",
     metaDescription:
-      "Encimeras de cuarzo compacto (Silestone, Dekton y similares) en Madrid: superficie no porosa, amplia gama de colores. Fabricación e instalación propia.",
+      "Encimeras de cuarzo compacto (tipo Silestone) en Madrid: superficie no porosa y amplia gama de colores. Fabricación e instalación propia.",
     eyebrow: "Materiales",
-    heroTitle: "Encimeras de cuarzo compacto (Silestone, Dekton y similares)",
+    // Corregido 2026-11-27: Dekton no es cuarzo compacto (es una superficie ultracompacta
+    // sinterizada, sin resinas, más próxima al porcelánico). Silestone sí es cuarzo.
+    heroTitle: "Encimeras de cuarzo compacto: no porosas y con mil acabados",
     heroDescription:
       "Superficie no porosa, fácil de limpiar y con una de las gamas de color y textura más amplias del mercado.",
     intro: [
-      "El cuarzo compacto es una piedra artificial fabricada a partir de cuarzo natural, combinado con resinas, lo que le da una superficie mucho más uniforme y no porosa que la piedra natural, sin perder buena parte de su dureza. Marcas como Silestone o Dekton trabajan con esta tecnología y son de las opciones más habituales en cocinas reformadas en los últimos años.",
+      "El cuarzo compacto es una piedra artificial fabricada a partir de cuarzo natural, combinado con resinas, lo que le da una superficie mucho más uniforme y no porosa que la piedra natural, sin perder buena parte de su dureza. Silestone es la marca más conocida de este tipo de material, una de las opciones más habituales en cocinas reformadas en los últimos años.",
       "Al no ser poroso, no necesita sellado y es muy resistente a manchas de vino, aceite, café o zumo de limón, algo que la piedra natural sin tratar no garantiza igual. Es además uno de los materiales con más variedad de color y textura, incluyendo acabados que imitan mármol o cemento con un mantenimiento mucho más sencillo que el original.",
       "No es un material recomendable para apoyar directamente ollas o sartenes muy calientes sin salvamanteles, por las resinas de su composición; te lo explicamos bien en la visita para que sepas qué esperar según tu forma de cocinar.",
     ],
@@ -91,6 +97,7 @@ export const materials: MaterialContent[] = [
   {
     slug: "granito",
     title: "Granito",
+    seoTitle: "Encimeras de granito en Madrid | La Reina de la Casa",
     heroImage: "/images/materiales/granito.jpg",
     metaDescription:
       "Encimeras de granito en Madrid: piedra natural de máxima dureza, con vetas únicas en cada pieza. Fabricación e instalación propia.",

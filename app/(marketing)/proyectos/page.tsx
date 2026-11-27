@@ -8,7 +8,7 @@ import { materials } from "@/lib/content/materials";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Proyectos | La Reina de la Casa",
+  title: "Proyectos de encimeras y reformas | La Reina de la Casa",
   description:
     "Encimeras y reformas realizadas en Madrid y alrededores: filtra por tipo de servicio y material para ver ejemplos reales.",
   path: "/proyectos",

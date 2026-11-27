@@ -5,7 +5,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { ProjectWizardButton } from "@/components/layout/ProjectWizardButton";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { GTM_ID } from "@/lib/analytics";
-import { PHONE_NUMBER_TEL, SITE_URL } from "@/lib/site";
+import { GOOGLE_MAPS_URL, PHONE_NUMBER_TEL, SITE_URL } from "@/lib/site";
 
 // JSON-LD LocalBusiness (Docs/BACKEND.md sección 5). Dirección y geo del showroom de Carabanchel
 // añadidos 2026-11-27 (confirmados por el cliente).
@@ -31,10 +31,11 @@ const localBusinessJsonLd = {
     longitude: -3.7200336,
   },
   areaServed: "Comunidad de Madrid",
+  hasMap: GOOGLE_MAPS_URL,
   // Perfiles oficiales: la ficha de Google Business Profile (showroom de C. de la Vía 30) y las
   // redes. Ayuda a Google a asociar la web con su ficha de Maps (2026-11-27).
   sameAs: [
-    "https://maps.google.com/?cid=14033418061005246333",
+    GOOGLE_MAPS_URL,
     "https://www.facebook.com/lrcencimeras",
     "https://www.instagram.com/encimeras_lrc",
   ],

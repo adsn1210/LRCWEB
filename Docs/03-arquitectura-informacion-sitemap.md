@@ -20,7 +20,7 @@ La estructura se organiza para que cada tipo de servicio y cada material tenga s
 | | `/servicios/reformas-de-bano` | Reforma integral de baño |
 | | `/servicios/reformas-integrales` | Vivienda completa y locales comerciales |
 | Materiales | `/materiales/porcelanico` | Página SEO dedicada a encimeras de porcelánico |
-| | `/materiales/cuarzo-compacto` | Página SEO dedicada a cuarzo (Silestone, Dekton, etc.) |
+| | `/materiales/cuarzo-compacto` | Página SEO dedicada a cuarzo (tipo Silestone; Dekton es ultracompacto, no cuarzo) |
 | | `/materiales/granito` | Página SEO dedicada a granito y variedades |
 | Proyectos | `/proyectos` | Galería filtrable por tipo de servicio y material, con fichas de proyecto |
 | Sobre nosotros | `/sobre-nosotros` | Historia, proceso de trabajo en 4 pasos, showroom, equipo |

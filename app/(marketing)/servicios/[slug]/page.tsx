@@ -4,6 +4,7 @@ import { Hero } from "@/components/marketing/Hero";
 import { ProcessSteps } from "@/components/marketing/ProcessSteps";
 import { ProjectCard } from "@/components/marketing/ProjectCard";
 import { CtaBand } from "@/components/marketing/CtaBand";
+import { FaqSection } from "@/components/marketing/FaqSection";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import Link from "next/link";
 import { getServiceBySlug, services } from "@/lib/content/services";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = getServiceBySlug(slug);
   if (!service) return {};
   return pageMetadata({
-    title: `${service.title} | La Reina de la Casa`,
+    title: service.seoTitle,
     description: service.metaDescription,
     path: `/servicios/${service.slug}`,
   });
@@ -57,20 +58,9 @@ export default async function ServicioPage({ params }: { params: Promise<{ slug:
     url: `${SITE_URL}/servicios/${service.slug}`,
   };
 
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: f.answer },
-    })),
-  };
-
   return (
     <main className="flex-1">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <Hero
         eyebrow={service.eyebrow}
@@ -132,27 +122,7 @@ export default async function ServicioPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
-      <section className="bg-base-100 py-14 md:py-20">
-        <div className="mx-auto max-w-3xl px-4 md:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wide text-accent-600">Preguntas frecuentes</p>
-          <h2 className="mt-2.5 font-serif text-3xl font-semibold text-ink-900 md:text-4xl">
-            Dudas sobre {service.title.toLowerCase()}
-          </h2>
-          <div className="mt-8 flex flex-col divide-y divide-base-200 border-y border-base-200">
-            {faqs.map((f) => (
-              <details key={f.question} className="group py-5">
-                <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-sans text-base font-semibold text-ink-900 focus-visible:ring-2 focus-visible:ring-accent-500">
-                  {f.question}
-                  <span className="text-accent-600 transition-transform group-open:rotate-45" aria-hidden="true">
-                    +
-                  </span>
-                </summary>
-                <p className="mt-3 text-base leading-relaxed text-ink-700">{f.answer}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
+      <FaqSection className="bg-base-100" title={`Dudas sobre ${service.title.toLowerCase()}`} faqs={faqs} />
 
       <section className="py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
