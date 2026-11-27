@@ -16,7 +16,7 @@ export const PHONE_NUMBER_TEL = "+34602023456";
 
 export const CONTACT_EMAIL = "info@lareinadelacasa.com";
 
-// Dirección del showroom, pendiente de que LRC la facilite. Mientras sea null, footer, /contacto y
-// /sobre-nosotros no muestran ninguna línea de dirección (antes se veía "[Dirección showroom]" en
-// todas las páginas). Al rellenarla, añadir también address/geo al JSON-LD de app/(marketing)/layout.tsx.
-export const SHOWROOM_ADDRESS: string | null = null;
+// Dirección del showroom confirmada 2026-11-27: local de Carabanchel (mismo local que aparece
+// en Google Maps como "La Reina de la Casa (usera)"). Al rellenarla, añadir también address/geo
+// al JSON-LD de app/(marketing)/layout.tsx — ya añadido en la misma fecha.
+export const SHOWROOM_ADDRESS = "C. de la Vía, 30, Carabanchel, 28019 Madrid";

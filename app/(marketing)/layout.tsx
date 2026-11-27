@@ -7,15 +7,29 @@ import { CookieBanner } from "@/components/layout/CookieBanner";
 import { GTM_ID } from "@/lib/analytics";
 import { PHONE_NUMBER_TEL, SITE_URL } from "@/lib/site";
 
-// JSON-LD LocalBusiness (Docs/BACKEND.md sección 5). TODO: añadir dirección completa (address/geo)
-// en cuanto LRC facilite los datos del showroom.
+// JSON-LD LocalBusiness (Docs/BACKEND.md sección 5). Dirección y geo del showroom de Carabanchel
+// añadidos 2026-11-27 (confirmados por el cliente).
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
+  "@id": `${SITE_URL}/#business`,
   name: "La Reina de la Casa",
   url: SITE_URL,
   image: `${SITE_URL}/logo.webp`,
   telephone: PHONE_NUMBER_TEL,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Calle de la Vía, 30",
+    addressLocality: "Madrid",
+    addressRegion: "Comunidad de Madrid",
+    postalCode: "28019",
+    addressCountry: "ES",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 40.3860325,
+    longitude: -3.7200336,
+  },
   areaServed: "Comunidad de Madrid",
   priceRange: "$$",
   openingHoursSpecification: [
