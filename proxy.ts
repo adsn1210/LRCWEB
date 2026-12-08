@@ -16,7 +16,7 @@ const WORDPRESS_PATH = /^\/(wp-admin|wp-content|wp-includes|wp-json|feed|comment
 // Palabras del spam inyectado (español, italiano e inglés, que es lo que aparece en el informe).
 // Ninguna página real de una empresa de encimeras y reformas las contiene en la URL.
 const SPAM_WORDS =
-  /casino|ruleta|roulette|blackjack|black-jack|tragaperras|slot|bingo|poker|apuesta|scommess|giochi|gioca|jackpot|bono-sin-deposito|giros-gratis|free-spins|bonus|betting|lotto|loteria|jugar-/i;
+  /casino|ruleta|roulette|blackjack|black-jack|tragaperras|tragamonedas|tragamoneda|slot|bingo|poker|apuesta|scommess|giochi|gioca|jackpot|bono-sin-deposito|giros-gratis|free-spins|bonus|betting|lotto|loteria|jugar-/i;
 
 function isSpamOrLegacy(request: NextRequest): boolean {
   const { pathname, searchParams } = request.nextUrl;
@@ -33,7 +33,18 @@ function isSpamOrLegacy(request: NextRequest): boolean {
 }
 
 export function proxy(request: NextRequest) {
-  if (!isSpamOrLegacy(request)) return NextResponse.next();
+  if (!isSpamOrLegacy(request)) {
+    // `skipTrailingSlashRedirect` (next.config.ts) desactiva la redirección automática de Next, así
+    // que se replica aquí para las páginas reales: /contacto/ → 308 → /contacto.
+    const { pathname } = request.nextUrl;
+    if (pathname.length > 1 && pathname.endsWith("/")) {
+      // new URL y no nextUrl.clone(): NextURL vuelve a poner la barra final al serializar.
+      const url = new URL(request.url);
+      url.pathname = pathname.replace(/\/+$/, "") || "/";
+      return NextResponse.redirect(url, 308);
+    }
+    return NextResponse.next();
+  }
   return new NextResponse("410 Gone - Esta página ya no existe.", {
     status: 410,
     headers: {

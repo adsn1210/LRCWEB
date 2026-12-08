@@ -11,6 +11,11 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Las URLs de spam del WordPress hackeado terminan en "/" (/casinos-andorra/). Con la redirección
+  // automática de Next, Google recibía 308 → /casinos-andorra → 410 y las clasificaba como
+  // "Página con redirección" (303 URLs en Search Console, 2026-12-08) en vez de eliminadas.
+  // Desactivándola, proxy.ts responde 410 directamente y hace él la redirección de las páginas reales.
+  skipTrailingSlashRedirect: true,
   images: {
     // Necesario para servir con next/image las imágenes subidas a Sanity (p. ej.
     // siteSettings.heroImage) — sin esto, cualquier <Image src={urlFor(...)...}> lanza un error
