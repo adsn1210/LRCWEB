@@ -5,6 +5,7 @@ import { ManageCookiesButton } from "@/components/layout/ManageCookiesButton";
 import { PhoneMenu } from "@/components/ui/PhoneMenu";
 import { TrackedEmailLink } from "@/components/ui/TrackedEmailLink";
 import { CONTACT_EMAIL, PHONE_NUMBER_DISPLAY, SHOWROOM_ADDRESS } from "@/lib/site";
+import { zones } from "@/lib/content/zones";
 
 const serviceLinks = [
   { label: "Encimeras de cocina", href: "/servicios/encimeras-de-cocina" },
@@ -30,11 +31,16 @@ const legalLinks = [
   { label: "Política de cookies", href: "/politica-de-cookies" },
 ];
 
-// TODO: rellenar las URLs reales de redes sociales de LRC (Docs/03-arquitectura-informacion-sitemap.md).
+// Páginas locales (lib/content/zones.ts): enlazarlas desde todo el sitio es lo que permite que
+// Google las descubra y les dé peso.
+const zoneLinks = zones.map((z) => ({ label: z.name, href: `/zonas/${z.slug}` }));
+
 // Solo se pintan las que tienen URL: un icono que enlaza a "#" parece una web a medio hacer.
+// Instagram y Facebook: los mismos perfiles que la ficha de Google Business y el sameAs del JSON-LD
+// (2026-12-08). TikTok y YouTube: el cliente no tiene.
 const socialLinks: { label: string; href: string | null; icon: typeof CameraIcon }[] = [
-  { label: "Instagram", href: null, icon: CameraIcon },
-  { label: "Facebook", href: null, icon: ChatIcon },
+  { label: "Instagram", href: "https://www.instagram.com/encimeras_lrc", icon: CameraIcon },
+  { label: "Facebook", href: "https://www.facebook.com/lrcencimeras", icon: ChatIcon },
   { label: "TikTok", href: null, icon: MusicNoteIcon },
   { label: "YouTube", href: null, icon: PlayIcon },
 ];
@@ -44,7 +50,7 @@ export function Footer() {
   return (
     <footer className="bg-base-100 py-16 pb-7">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <Image src="/logo.webp" alt="La Reina de la Casa" width={150} height={32} className="h-8 w-auto" />
             <p className="mt-4 text-sm text-ink-700">
@@ -70,6 +76,7 @@ export function Footer() {
 
           <FooterColumn title="Servicios" links={serviceLinks} />
           <FooterColumn title="Enlaces" links={otherLinks} />
+          <FooterColumn title="Zonas" links={zoneLinks} />
 
           <div>
             <p className="text-xs font-bold uppercase tracking-wide text-ink-900">Contacto</p>

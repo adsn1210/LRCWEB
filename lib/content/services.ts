@@ -26,7 +26,7 @@ export const services: ServiceContent[] = [
     seoTitle: "Encimeras de cocina a medida en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/encimeras-de-cocina.jpg",
     metaDescription:
-      "Encimeras de cocina a medida en porcelánico, cuarzo compacto y granito: plantillado, fabricación en taller propio e instalación en Madrid.",
+      "Encimeras a medida en porcelánico, cuarzo y granito. Medimos en tu casa, fabricamos en taller propio y retiramos la antigua. Presupuesto gratis en Madrid.",
     eyebrow: "Encimeras de cocina",
     heroTitle: "Encimeras de cocina a medida en porcelánico, cuarzo compacto y granito",
     heroDescription:
@@ -68,7 +68,7 @@ export const services: ServiceContent[] = [
     seoTitle: "Reformas de cocina en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/reformas-de-cocina.jpg",
     metaDescription:
-      "Reforma integral de cocina en Madrid: diseño, mobiliario a medida, encimera y electrodomésticos con un único equipo de principio a fin.",
+      "Reforma de cocina en Madrid con un solo equipo: diseño, muebles a medida y encimera de taller propio. Presupuesto cerrado y gratis, sin intermediarios.",
     eyebrow: "Reforma de cocina",
     heroTitle: "Reforma integral de cocina, de la demolición a la última pieza",
     heroDescription:
@@ -98,7 +98,7 @@ export const services: ServiceContent[] = [
     seoTitle: "Reformas de baño en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/reformas-de-bano.jpg",
     metaDescription:
-      "Reforma de baño en Madrid: demolición, instalaciones, alicatado, sanitarios, mampara y encimera con un único equipo.",
+      "Reforma de baño en Madrid de principio a fin: demolición, fontanería, alicatado, sanitarios, mampara y encimera con un único equipo. Presupuesto gratis.",
     eyebrow: "Reforma de baño",
     heroTitle: "Reforma de baño: alicatado, sanitarios y mampara con un único equipo",
     heroDescription:
@@ -128,7 +128,7 @@ export const services: ServiceContent[] = [
     seoTitle: "Reformas integrales en Madrid | La Reina de la Casa",
     heroImage: "/images/servicios/reformas-integrales.jpg",
     metaDescription:
-      "Reforma integral de vivienda o local comercial en Madrid, llave en mano: albañilería, instalaciones y acabados con un único interlocutor.",
+      "Reforma integral de pisos y locales en Madrid, llave en mano: albañilería, instalaciones y acabados con un único interlocutor. Pide presupuesto gratis.",
     eyebrow: "Reforma integral",
     heroTitle: "Reforma integral de vivienda o local comercial, llave en mano",
     heroDescription:

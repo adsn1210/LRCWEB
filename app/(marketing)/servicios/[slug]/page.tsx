@@ -10,6 +10,7 @@ import Link from "next/link";
 import { getServiceBySlug, services } from "@/lib/content/services";
 import { getMaterialBySlug } from "@/lib/content/materials";
 import { serviceFaqs, serviceMaterials } from "@/lib/content/service-faqs";
+import { zones } from "@/lib/content/zones";
 import { getProjects, toProjectCardData } from "@/lib/sanity-projects";
 import { SERVICE_AREAS, SITE_URL } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
@@ -138,6 +139,15 @@ export default async function ServicioPage({ params }: { params: Promise<{ slug:
             {SERVICE_AREAS.map((area) => (
               <li key={area} className="border border-base-200 bg-base-50 px-3 py-1.5 text-sm text-ink-700">
                 {area}
+              </li>
+            ))}
+          </ul>
+          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+            {zones.map((z) => (
+              <li key={z.slug}>
+                <Link href={`/zonas/${z.slug}`} className="text-sm text-accent-600 hover:underline">
+                  {service.title} en {z.name} →
+                </Link>
               </li>
             ))}
           </ul>

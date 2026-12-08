@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { services } from "@/lib/content/services";
 import { materials } from "@/lib/content/materials";
+import { zones } from "@/lib/content/zones";
 
 // TODO: extender con las rutas dinámicas de proyectos (Sanity) en cuanto existan fichas reales
 // (ver Docs/03-arquitectura-informacion-sitemap.md). Servicios y materiales ya se generan a
@@ -33,5 +34,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...materialRoutes];
+  const zoneRoutes: MetadataRoute.Sitemap = zones.map((z) => ({
+    url: `${SITE_URL}/zonas/${z.slug}`,
+    lastModified,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...materialRoutes, ...zoneRoutes];
 }

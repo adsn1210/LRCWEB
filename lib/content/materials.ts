@@ -28,7 +28,7 @@ export const materials: MaterialContent[] = [
     seoTitle: "Encimeras de porcelánico en Madrid | La Reina de la Casa",
     heroImage: "/images/materiales/porcelanico-encimera.jpg",
     metaDescription:
-      "Encimeras de porcelánico técnico en Madrid: resistencia a rayaduras y calor, grandes formatos y mínimas juntas. Fabricación e instalación propia.",
+      "Encimeras de porcelánico en Madrid: resisten rayaduras y calor, en gran formato y con mínimas juntas. Taller e instalación propios. Ven a ver muestras.",
     eyebrow: "Materiales",
     heroTitle: "Encimeras de porcelánico: resistencia y grandes formatos sin juntas",
     heroDescription:
@@ -63,7 +63,7 @@ export const materials: MaterialContent[] = [
     seoTitle: "Encimeras de cuarzo compacto en Madrid | La Reina de la Casa",
     heroImage: "/images/materiales/cuarzo-compacto.jpg",
     metaDescription:
-      "Encimeras de cuarzo compacto (tipo Silestone) en Madrid: superficie no porosa y amplia gama de colores. Fabricación e instalación propia.",
+      "Encimeras de cuarzo compacto (tipo Silestone) en Madrid: no porosas y en muchos colores. Taller e instalación propios. Ven a ver muestras a Carabanchel.",
     eyebrow: "Materiales",
     // Corregido 2026-11-27: Dekton no es cuarzo compacto (es una superficie ultracompacta
     // sinterizada, sin resinas, más próxima al porcelánico). Silestone sí es cuarzo.
@@ -100,7 +100,7 @@ export const materials: MaterialContent[] = [
     seoTitle: "Encimeras de granito en Madrid | La Reina de la Casa",
     heroImage: "/images/materiales/granito.jpg",
     metaDescription:
-      "Encimeras de granito en Madrid: piedra natural de máxima dureza, con vetas únicas en cada pieza. Fabricación e instalación propia.",
+      "Encimeras de granito en Madrid: piedra natural muy dura y con vetas únicas. Fabricamos en taller propio e instalamos con nuestro equipo. Presupuesto gratis.",
     eyebrow: "Materiales",
     heroTitle: "Encimeras de granito: piedra natural de máxima dureza",
     heroDescription:
